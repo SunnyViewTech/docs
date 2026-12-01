@@ -1,62 +1,57 @@
 ---
-sidebar_position: 20
-title: OSC 方式
+sidebar_position: 30
+title: OSC モード
 slug: /vrchat-osc
 className: translation-complete
 ---
 
-# VRChat フルボディトラッキング
+import FbtCalibration from './_fbt-calibration.md';
 
-:::info ご注意
-以下の Dollars MoCap 製品が VRChat のフルボディトラッキングに対応しています。
+# OSC モード
 
-- Dollars DEEP（v.240306 以降）
+OSC モードでは、Dollars MoCap が OSC で腰と両足の位置を直接 VRChat に送信します。実機のヘッドセットとコントローラーと組み合わせることで、SteamVR Plugin をインストールせずにフルボディトラッキングを実現できます。
+
+:::warning ご注意
+OSC モードとハイブリッドモードは似ており、どちらもモーションキャプチャデータで実機のデバイスのトラッキングを補います。ただしハイブリッドモードでは、トラッキングデータをより包括的に処理・最適化できるため、フルボディトラッキングがより安定して正確になります。
+
+そのため、PC で VRChat を実行する場合は [ハイブリッドモード](/vrchat-hybrid) をおすすめします。スタンドアロンのヘッドセットで VRChat を単体で実行する場合は、OSC モードを使用してください。
 :::
 
 ## 準備
 
-### Dollars MoCap 側
-
-VRChat 送信を有効にしてください。必要に応じて、IP アドレスとポートも変更できます。
-
-![](../../img/2024_03_07_17_43_26-Dollars_DEEP.png)
-
 ### VRChat 側
 
-#### OSC を有効にする
+1. コントローラーのメニューボタンを長押しして、アクションメニュー（Action Menu）を開きます。
 
-Action Menu を開き、**Options > OSC** の順に選択して OSC の設定を開きます。
+   ![](../../img/vrchat-osc-1-action-menu.jpg)
 
-![](../../img/osc-option1.png)
+2. **Options** を選択します。
 
-**Enabled** をクリックして OSC を有効にします。
+   ![](../../img/vrchat-osc-2-options.jpg)
 
-![](../../img/osc-option2.png)
+3. **OSC** を選択します。
 
-Action Menu の開き方はコントローラーによって異なります。詳しくは以下の VRChat ドキュメントを参照してください。
+   ![](../../img/vrchat-osc-3-osc.jpg)
 
-https://docs.vrchat.com/docs/action-menu
+4. **Enabled** を選択して、OSC をオンにします。
 
-OSC を有効にすると、Quick Menu の **Sit/Stand** が **Calibrate FBT** に置き換わります。
+   ![](../../img/vrchat-osc-4-enabled.jpg)
 
-![](../../img/osc-option3.png)
+### Dollars MoCap 側
 
-#### Legacy Calibration モード
+**送信** タブで **VRChat OSC** を有効にし、ポートはデフォルトの 9000 のまま、**実際の身長** にご自身の身長を入力してください。トラッカーの位置はこの身長をもとに、VRChat 上の体の位置に合うようにスケーリングされます。
 
-また、Settings で **Legacy Calibration** を On にすることをおすすめします。
+![](../../img/mono-stream-vrchat-osc.png)
 
-![](../../img/osc-option4.png)
+続いて、同じタブの上部にある **接続先 IP** に、VRChat を実行しているデバイスの IP アドレスを入力します。
 
-これで準備は完了です。
+![](../../img/mono-stream-target-ip.png)
 
-## キャリブレーション
+| 接続先 IP | VRChat の実行方法 |
+| --- | --- |
+| PC の IP | PC で実行する場合（Steam Link などでヘッドセットにストリーミングする場合を含む） |
+| ヘッドセットの IP | スタンドアロンのヘッドセットで単体実行する場合 |
 
-Dollars DEEP でキャリブレーションを完了した後、Quick Menu の **Calibrate FBT** をクリックします。
+## フルボディキャリブレーション
 
-![](../../img/osc1.png)
-
-この時点で、腰と脚の位置にトラッカーが表示されるはずです。
-
-![](../../img/osc2.png)
-
-その後、両腕を横に伸ばし、左右のコントローラーのトリガーを同時に引くと、キャリブレーションが完了します。
+<FbtCalibration />

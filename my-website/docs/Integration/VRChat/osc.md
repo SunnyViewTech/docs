@@ -1,61 +1,56 @@
 ---
-sidebar_position: 20
-title: OSC Method
+sidebar_position: 30
+title: OSC Mode
 slug: /vrchat-osc
 ---
 
-# VRChat Full-Body Tracking
+import FbtCalibration from './_fbt-calibration.md';
 
-:::info
-The following Dollars MoCap product supports VRChat Full-Body Trackings,
+# OSC Mode
 
-- Dollars DEEP (since v.240306)
+In OSC mode, Dollars MoCap sends the positions of your hip and feet directly to VRChat over OSC. Together with your physical headset and controllers, this gives you full-body tracking without installing the SteamVR plugin.
+
+:::warning
+OSC mode and hybrid mode are similar, as both use motion capture data to complement your physical devices. In hybrid mode, however, Bridge can process and optimize the tracking data more extensively, resulting in more stable and accurate full-body tracking.
+
+So when VRChat runs on a PC, we recommend [hybrid mode](/vrchat-hybrid). Use OSC mode when VRChat runs standalone on a headset.
 :::
 
 ## Preparations
 
-### Dollars MoCap Side
-
-Please enable VRChat Streaming. If necessary, modify the IP address and port.
-
-![](../../img/2024_03_07_17_43_26-Dollars_DEEP.png)
-
 ### VRChat Side
 
-#### Enable OSC
+1. Press and hold the menu button on your controller to open the Action Menu.
 
-Open the Action Menu, and access the OSC settings via **Options > OSC**.
+   ![](../../img/vrchat-osc-1-action-menu.jpg)
 
-![](../../img/osc-option1.png)
+2. Select **Options**.
 
-Click **Enabled** to activate OSC.
+   ![](../../img/vrchat-osc-2-options.jpg)
 
-![](../../img/osc-option2.png)
+3. Select **OSC**.
 
-Depending on the controller you use, the method to open the Action Menu varies. Please refer to the following VRChat documentation.
+   ![](../../img/vrchat-osc-3-osc.jpg)
 
-https://docs.vrchat.com/docs/action-menu
+4. Select **Enabled** to turn on OSC.
 
-After enabling OSC, the **Sit/Stand** option in the Quick Menu will be replaced with the **Calibrate FBT** option.
+   ![](../../img/vrchat-osc-4-enabled.jpg)
 
-![](../../img/osc-option3.png)
+### Dollars MoCap Side
 
-#### Legacy Calibration Mode
+On the **Stream** tab, enable **VRChat OSC**, keep the default port 9000, and enter your height in **Real Height**. Tracker positions are scaled to this height so that they line up with your body in VRChat.
 
-Additionally, it's recommended to set the **Legacy Calibration** option to On in the Settings.
+![](../../img/mono-stream-vrchat-osc.png)
 
-![](../../img/osc-option4.png)
+Then, in **Target IP** at the top of the same tab, enter the IP address of the device running VRChat.
 
-Preparation is now complete.
+![](../../img/mono-stream-target-ip.png)
 
-## Calibration
+| Target IP | How VRChat runs |
+| --- | --- |
+| PC IP | On a PC, including streaming to a headset with Steam Link or similar |
+| Headset IP | Standalone on the headset |
 
-After completing calibration in Dollars DEEP, click the **Calibrate FBT** option in the Quick Menu.
+## Full-Body Calibration
 
-![](../../img/osc1.png)
-
-At this point, you should see trackers at your waist and leg positions.
-
-![](../../img/osc2.png)
-
-Then, extend your arms to the sides and simultaneously pull the triggers on both hands to complete the calibration.
+<FbtCalibration />

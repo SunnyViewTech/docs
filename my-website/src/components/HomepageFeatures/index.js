@@ -4,6 +4,25 @@ import clsx from 'clsx';
 import styles from './styles.module.css';
 import Translate, {translate} from '@docusaurus/Translate';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+
+// Pages with no translation in non-English locales. The sidebar there lists translated docs only
+// (sidebarItemsGenerator in docusaurus.config.js), so these cards open the English site instead.
+const ENGLISH_ONLY = new Set([
+  '/category/dollars-deep',
+  '/category/dollars-viva',
+  '/category/dollars-egao',
+  '/category/dollars-nvis',
+  '/faq',
+]);
+
+function useCardLink(link) {
+  const {siteConfig, i18n} = useDocusaurusContext();
+  if (i18n.currentLocale !== i18n.defaultLocale && ENGLISH_ONLY.has(link)) {
+    return {to: siteConfig.url + link, target: '_self'};
+  }
+  return {to: link};
+}
 
 const MotionCaptureProducts = [
   {
@@ -72,9 +91,10 @@ const IntegrationFeatures = [
 
 function Feature({Svg, title, description1, description2, link}) {
   const imgUrl = useBaseUrl(Svg);
+  const linkProps = useCardLink(link);
   return (
     <div className={clsx('col col--4')} >
-      <Link to={link} style={{ textDecoration: 'none'}}>
+      <Link {...linkProps} style={{ textDecoration: 'none'}}>
           <div className="text--center">
             <img src={imgUrl} alt="alternative text" className={styles.featureSvg} />
           </div>
@@ -91,9 +111,10 @@ function Feature({Svg, title, description1, description2, link}) {
 // For the second row features, we'll use a wider layout (col--6 instead of col--4)
 function AdditionalFeature({Svg, title, description1, description2, link}) {
   const imgUrl = useBaseUrl(Svg);
+  const linkProps = useCardLink(link);
   return (
     <div className={clsx('col col--6')} >
-      <Link to={link} style={{ textDecoration: 'none'}}>
+      <Link {...linkProps} style={{ textDecoration: 'none'}}>
           <div className="text--center">
             <img src={imgUrl} alt="alternative text" className={styles.featureSvg} />
           </div>

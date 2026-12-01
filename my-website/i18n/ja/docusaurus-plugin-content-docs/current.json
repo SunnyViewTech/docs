@@ -4,7 +4,7 @@
     "description": "The label for version current"
   },
   "sidebar.tutorialSidebar.category.Dollars MONO": {
-    "message": "Dollars MONO (日本語対応)",
+    "message": "Dollars MONO",
     "description": "The label for category Dollars MONO in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Dollars MONO.link.generated-index.description": {
@@ -28,7 +28,7 @@
     "description": "The label for category Dollars VIVA in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Dollars SAYA": {
-    "message": "Dollars SAYA (日本語対応)",
+    "message": "Dollars SAYA",
     "description": "The label for category Dollars SAYA in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Dollars SAYA.link.generated-index.description": {
@@ -88,27 +88,27 @@
     "description": "The label for category iClone and CTA in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.SteamVR": {
-    "message": "SteamVR (日本語対応)",
+    "message": "SteamVR",
     "description": "The label for category SteamVR in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.SteamVR.link.generated-index.description": {
-    "message": "実機のヘッドセットがなくても、Dollars MoCap は SteamVR を通じて VR ヘッドセット、コントローラー、最大 8 個のトラッカーをシミュレートし、モーションキャプチャデータで動かすことができます。これにより、VRChat などのアプリでフルボディトラッキングを実現できます。",
+    "message": "Dollars MoCap は SteamVR を通じて仮想のヘッドセット、コントローラー、最大 8 個のトラッカーを提供し、モーションキャプチャデータで動かすことができます。これにより、VRChat などのアプリでフルボディトラッキングを実現できます。",
     "description": "The generated-index page description for category SteamVR in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.VRChat": {
-    "message": "VRChat (日本語対応)",
+    "message": "VRChat",
     "description": "The label for category VRChat in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.VRChat.link.generated-index.description": {
-    "message": "Dollars MoCap では、VRChat でフルボディトラッキングを行う方法を 2 つ提供しています。ヘッドセットなし方式では、Dollars MoCap SteamVR Plugin を使って VR ヘッドセットとトラッカーをシミュレートします。OSC 方式では、OSC で体の位置を VRChat に送信します。",
+    "message": "Dollars MoCap では、VRChat でフルボディトラッキングを行う方法を 3 つ提供しています。VR ヘッドセットがない場合はバーチャルモードを使用し、Dollars MoCap SteamVR Plugin が VR ヘッドセット、コントローラー、トラッカーをシミュレートします。VR ヘッドセットがある場合はハイブリッドモードを使用でき、Plugin がトラッカーを提供します。OSC モードでは、OSC で体の位置を VRChat に送信します。",
     "description": "The generated-index page description for category VRChat in sidebar tutorialSidebar"
   },
-  "sidebar.tutorialSidebar.category.Headset-Free": {
-    "message": "ヘッドセットなし方式",
-    "description": "The label for category Headset-Free in sidebar tutorialSidebar"
+  "sidebar.tutorialSidebar.category.Virtual Mode": {
+    "message": "バーチャルモード",
+    "description": "The label for category Virtual Mode in sidebar tutorialSidebar"
   },
-  "sidebar.tutorialSidebar.category.Headset-Free.link.generated-index.description": {
+  "sidebar.tutorialSidebar.category.Virtual Mode.link.generated-index.description": {
     "message": "VR デバイスなしで VRChat を使用する方法を紹介します。",
-    "description": "The generated-index page description for category Headset-Free in sidebar tutorialSidebar"
+    "description": "The generated-index page description for category Virtual Mode in sidebar tutorialSidebar"
   }
 }

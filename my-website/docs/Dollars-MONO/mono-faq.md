@@ -60,28 +60,44 @@ The **screen-capture-recorder** camera from ShareX may cause MONO to crash. We r
 
 :::
 
-## The Camera Cannot Be Turned On
+## The Camera Won't Turn On
 
 Please check [this](/Dollars-MONO/mono-errors#camera-error) out.
 
-## Characters Are Floating or Stuck in the Grounds
+## Characters Float or Sink into the Ground
 
 If you're using the camera for real-time capture, performing a [calibration](/Dollars-MONO/calibration) and selecting the appropriate [Motion Capture Mode](/Dollars-MONO/mode) before starting will help prevent characters from floating or sinking into the ground.
 
-If you are experiencing this problem when motion capture is performed via video, you can try to play the video via an external player, capture the playback using OBS, adjust the position appropriately, and then input Dollars MONO via the virtual camera.
+If you are experiencing this problem when motion capture is performed via video, you can try to play the video via an external player, capture the playback with OBS, adjust the position as needed, and then feed the video into Dollars MONO through the virtual camera.
 
 For more information on using the OBS virtual camera, refer to the section [Using Virtual Camera as Input](/Dollars-MONO/virtualcam).
 
 ## Video Stuttering and Other Issues
 
-You can try to lower the video resolution, or video frame rate.
+You can try to lower the video resolution or frame rate.
 
-Or you can use an external player to play the video, and then transfer the video into Dollars MONO via OBS's virtual camera. Using an external player can also provide you some playback control, which is easier to use.
+Or you can play the video in an external player and send it to Dollars MONO through OBS Virtual Camera. An external player also gives you more control over playback.
 
 You can refer to [Using Virtual Camera as Input](/Dollars-MONO/virtualcam) for more information about how to use the OBS virtual camera.
 
+## Low Frame Rate{#low-fps}
+
+On a computer with more than one graphics card, MONO uses the card with the most video memory by default for inference such as enhanced hands and NVIS face capture. If the frame rate is noticeably low, the selected card may be the slower one, and you can choose the graphics card yourself with a launch argument.
+
+1. Open cmd in the MONO installation folder and run the following command to list the graphics cards and their numbers.
+
+   ```bat
+   Dollars_MONO.exe -gpulist
+   ```
+
+2. Start MONO with `-gpu` followed by the number. For example, to use card 1:
+
+   ```bat
+   Dollars_MONO.exe -gpu 1
+   ```
+
 ## How to Use Your Cell Phone Camera as Input
 
-To use your cell phone camera, first, find appropriate software to stream the image from your phone to your computer. Then, use the OBS virtual camera to transfer the image into Dollars MONO.
+To use your cell phone camera, first, find appropriate software to stream the image from your phone to your computer. Then, use the OBS virtual camera to send the video feed to Dollars MONO.
 
 You can refer to [Using Virtual Camera as Input](/Dollars-MONO/virtualcam) for more information about how to use the OBS virtual camera.

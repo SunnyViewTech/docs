@@ -54,6 +54,28 @@ const config = {
         docs: {
           routeBasePath: '/',
           sidebarPath: './sidebars.js',
+          // In a translated locale (ja), list only the docs that have a translation in i18n/<locale>/.
+          // Untranslated docs still open (English fallback) but are left out of the sidebar.
+          // The English build has no i18n sources, so nothing is filtered there.
+          sidebarItemsGenerator: async ({defaultSidebarItemsGenerator, ...args}) => {
+            const items = await defaultSidebarItemsGenerator(args);
+            const translated = new Set(
+              args.docs.filter((d) => d.source.includes('/i18n/')).map((d) => d.id),
+            );
+            if (translated.size === 0) return items;
+            const keep = (list) =>
+              list.flatMap((item) => {
+                if (item.type === 'doc') return translated.has(item.id) ? [item] : [];
+                if (item.type === 'category') {
+                  const children = keep(item.items);
+                  const linkOk = item.link?.type === 'doc' ? translated.has(item.link.id) : false;
+                  if (children.length === 0 && !linkOk) return [];
+                  return [{...item, items: children}];
+                }
+                return [item];
+              });
+            return keep(items);
+          },
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
         },

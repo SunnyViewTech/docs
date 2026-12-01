@@ -1,7 +1,7 @@
 ---
 sidebar_position: 20
 title: フルボディキャリブレーション
-slug: /vrchat-steamvr-fbt
+slug: /vrchat-virtual-fbt
 className: translation-complete
 ---
 
@@ -13,7 +13,7 @@ className: translation-complete
 
 この設定は一度だけ行えば十分です。以降のキャリブレーションで再度設定する必要はありません。
 
-<video controls width="100%">
+<video controls width="100%" style={{aspectRatio: '1544 / 740'}}>
   <source src="/ja/vrchat-fbt-real-height.mp4"/>
 </video>
 
@@ -26,25 +26,25 @@ className: translation-complete
 
 ### 1. Dollars MoCap でのキャリブレーション（MONO の例）
 
-<video controls width="100%">
+<video controls width="100%" style={{aspectRatio: '1700 / 1068'}}>
   <source src="/ja/vrchat-fbt-mocap-calibration.mp4"/>
 </video>
 
 ### 2. クイックメニューを開いて Calibrate をクリック
 
-<video controls width="100%">
+<video controls width="100%" style={{aspectRatio: '1544 / 1412'}}>
   <source src="/ja/vrchat-fbt-calibrate.mp4"/>
 </video>
 
-### 3. Calibrate FBT をクリックして両腕を伸ばす
+### 3. **Calibrate FBT** をクリックして両腕を伸ばす
 
-<video controls width="100%">
+<video controls width="100%" style={{aspectRatio: '1544 / 1412'}}>
   <source src="/ja/vrchat-fbt-countdown.mp4"/>
 </video>
 
 ### 4. フルボディキャリブレーションの完了
 
-<video controls width="100%">
+<video controls width="100%" style={{aspectRatio: '1544 / 1412'}}>
   <source src="/ja/vrchat-fbt-done.mp4"/>
 </video>
 

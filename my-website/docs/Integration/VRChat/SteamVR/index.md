@@ -1,13 +1,13 @@
 ---
-title: Headset-Free
-slug: /vrchat-steamvr
+title: Virtual Mode
+slug: /vrchat-virtual
 ---
 
 import DocCardList from '@theme/DocCardList';
 
-# Headset-Free
+# Virtual Mode
 
-How to use VRChat without a VR device.
+This page explains how to use VRChat without a VR device.
 
 The video below walks through the whole process, from installation to full-body tracking.
 

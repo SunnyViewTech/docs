@@ -1,14 +1,14 @@
 ---
-title: ヘッドセットなし方式
-slug: /vrchat-steamvr
+title: バーチャルモード
+slug: /vrchat-virtual
 className: translation-complete
 ---
 
 import DocCardList from '@theme/DocCardList';
 
-# ヘッドセットなし方式
+# バーチャルモード
 
-VR デバイスなしで VRChat を使用する方法を紹介します。
+このページでは、VR デバイスなしで VRChat を使用する方法を紹介します。
 
 以下の動画では、インストールからフルボディトラッキングまでの流れを一通りご覧いただけます。
 

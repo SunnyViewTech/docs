@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
 title: Stream Camera
-slug: /vrchat-steamvr-camera
+slug: /vrchat-virtual-camera
 ---
 
 # Stream Camera
@@ -49,6 +49,18 @@ Turn off Flying mode before you exit Mouse & Keyboard control. If you do it the 
   <source src="/vrchat-stream-camera-flipped.mp4"/>
 </video>
 :::
+
+## Toggling Flying Mode from Bridge
+
+You can also turn Flying mode on and off with **Camera Flying** in Bridge, without entering Mouse & Keyboard control or using the camera settings in VR View. This button controls VRChat over OSC, so enable OSC in VRChat first, as described in [OSC Mode](/vrchat-osc#vrchat-side).
+
+1. Click **Camera Flying** in Bridge. The button is highlighted when Flying mode is on.
+2. Switch to the VRChat window and use the mouse and keyboard to adjust the camera position and angle.
+3. When you are done, switch back to Bridge and click **Camera Flying** again to turn off Flying mode. The camera stays where it is, and moving the mouse in the VRChat window no longer changes the view.
+
+<video controls width="100%">
+  <source src="/vrchat-stream-camera-flying-bridge.mp4"/>
+</video>
 
 ## Closing the Stream Camera
 

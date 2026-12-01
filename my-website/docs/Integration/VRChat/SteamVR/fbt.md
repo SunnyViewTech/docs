@@ -1,18 +1,18 @@
 ---
 sidebar_position: 20
 title: Full-Body Calibration
-slug: /vrchat-steamvr-fbt
+slug: /vrchat-virtual-fbt
 ---
 
 # Full-Body Calibration
 
 ## First-Time Setup
 
-Before your first calibration, set **User Real Height** to 5' 11" (1.80 m) in the **Tracking & IK** settings of the Main Menu. This is the height of the avatar in Dollars MoCap, and matching it helps your VRChat avatar reproduce your motion more accurately.
+Before your first calibration, set **User Real Height** to 5' 11" (1.80 m) in the **Tracking & IK** settings of the Main Menu. Set this value to match the avatar height configured in Dollars MoCap to help your VRChat avatar reproduce your movements more accurately.
 
 You only need to set this once. There is no need to set it again for later calibrations.
 
-<video controls width="100%">
+<video controls width="100%" style={{aspectRatio: '1544 / 740'}}>
   <source src="/vrchat-fbt-real-height.mp4"/>
 </video>
 
@@ -25,25 +25,25 @@ You only need to set this once. There is no need to set it again for later calib
 
 ### 1. Motion Capture Calibration in Dollars MoCap, Using MONO as an Example
 
-<video controls width="100%">
+<video controls width="100%" style={{aspectRatio: '1700 / 1068'}}>
   <source src="/vrchat-fbt-mocap-calibration.mp4"/>
 </video>
 
 ### 2. Open the Quick Menu and Click Calibrate
 
-<video controls width="100%">
+<video controls width="100%" style={{aspectRatio: '1544 / 1412'}}>
   <source src="/vrchat-fbt-calibrate.mp4"/>
 </video>
 
-### 3. Click Calibrate FBT and Raise Your Arms
+### 3. Click **Calibrate FBT** and Raise Your Arms
 
-<video controls width="100%">
+<video controls width="100%" style={{aspectRatio: '1544 / 1412'}}>
   <source src="/vrchat-fbt-countdown.mp4"/>
 </video>
 
 ### 4. Full-Body Calibration Complete
 
-<video controls width="100%">
+<video controls width="100%" style={{aspectRatio: '1544 / 1412'}}>
   <source src="/vrchat-fbt-done.mp4"/>
 </video>
 

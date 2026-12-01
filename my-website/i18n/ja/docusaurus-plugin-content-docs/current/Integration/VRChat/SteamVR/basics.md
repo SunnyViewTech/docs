@@ -1,23 +1,19 @@
 ---
 sidebar_position: 10
 title: 基本操作
-slug: /vrchat-steamvr-basics
+slug: /vrchat-virtual-basics
 className: translation-complete
 ---
 
 # VRChat の基本操作
 
 :::info ご注意
-ご使用の前に、[SteamVR はじめに](/steamvr-getstarted) に従って Dollars MoCap の SteamVR ドライバーをインストールし、Dollars MoCap 製品で SteamVR への送信を有効にしてください。
+ご使用の前に、[SteamVR はじめに](/steamvr-getstarted) に従って Dollars MoCap の SteamVR ドライバーをインストールし、Dollars MoCap 製品の **送信** タブで **SteamVR** を有効にしてください。
 :::
 
 :::warning 警告
-VRChat の操作は VR デバイス向けに設計されています。VR デバイスなしで操作するため、操作感がスムーズでない場合があります。あらかじめご了承ください。
-
-操作性は今後も継続して改善していきます。
+VRChat の操作は VR デバイス向けに設計されています。VR デバイスなしで操作する場合、操作感がスムーズでないことがあります。
 :::
-
-マウスとキーボードで Avatar の移動や方向転換ができるほか、Avatar の変更や他の World への移動もできます。
 
 ## 移動と方向転換
 
@@ -42,68 +38,88 @@ Bridge で **マウス＆キーボード操作** をクリックした後、以�
 | アクションメニュー（Action Menu） | E を押して開く、または閉じる |
 | メインメニュー（Main Menu） | クイックメニューから開く |
 
-メニューを開いたら、マウスでメニュー項目にカーソルを合わせ、左クリックで選択します。操作が終わったら Esc を押してマウス＆キーボード操作を終了すると、頭と両手はモーションキャプチャによる操作に戻ります。
+マウスでメニュー項目にカーソルを合わせ、左クリックで選択します。操作が終わったら Esc を押してマウス＆キーボード操作を終了すると、頭と両手はモーションキャプチャによる操作に戻ります。
 
 ### クイックメニュー
 
-<video controls width="100%">
-  <source src="/ja/vrchat-quick-menu.mp4"/>
+<video controls width="100%" style={{aspectRatio: '1520 / 708'}}>
+  <source src="/ja/vrchat-menu-quick.mp4"/>
 </video>
 
 ### アクションメニュー
 
-<video controls width="100%">
-  <source src="/ja/vrchat-action-menu.mp4"/>
+<video controls width="100%" style={{aspectRatio: '1520 / 708'}}>
+  <source src="/ja/vrchat-menu-action.mp4"/>
 </video>
 
 ### メインメニュー
 
 クイックメニューを開き、右下の設定ボタンをクリックしてから、右上の拡大ボタンをクリックすると、メインメニューに入ります。
 
-また、クイックメニューのホーム画面（Launch Pad）にある **Avatars** や **Worlds** などのボタンをクリックすると、メインメニューの該当ページに直接移動することもできます。
+<video controls width="100%" style={{aspectRatio: '1520 / 708'}}>
+  <source src="/ja/vrchat-menu-main.mp4"/>
+</video>
 
-<video controls width="100%">
-  <source src="/ja/vrchat-main-menu.mp4"/>
+また、クイックメニューのホーム画面（Launch Pad）にある **Avatars** や **Worlds** などのボタンをクリックすると、メインメニューの該当ページに直接移動できます。
+
+<video controls width="100%" style={{aspectRatio: '1520 / 708'}}>
+  <source src="/ja/vrchat-menu-launchpad.mp4"/>
 </video>
 
 ## Avatar の選択
 
 1. Bridge で **マウス＆キーボード操作** をクリックし、Q を押してクイックメニューを開きます。
-2. クイックメニューからメインメニューを開き、**Avatars** ページに移動します。
-3. 使用したい Avatar を選択して適用します。
+2. クイックメニューのホーム画面で **Avatars** をクリックします。
+3. 使用したい Avatar を選択し、**Apply** をクリックすると変更されます。
 
-<video controls width="100%">
-  <source src="/ja/vrchat-select-avatar.mp4"/>
+<video controls width="100%" style={{aspectRatio: '1520 / 708'}}>
+  <source src="/ja/vrchat-launchpad-avatar.mp4"/>
 </video>
 
 ## World の選択
 
 1. Bridge で **マウス＆キーボード操作** をクリックし、Q を押してクイックメニューを開きます。
-2. クイックメニューからメインメニューを開き、**Worlds** ページに移動します。
-3. 行きたい World を選択して入ります。
+2. クイックメニューのホーム画面で **Worlds** をクリックします。
+3. 行きたい World を選択し、**Join** をクリックすると参加できます。
 
-<video controls width="100%">
-  <source src="/ja/vrchat-select-world.mp4"/>
+<video controls width="100%" style={{aspectRatio: '1520 / 708'}}>
+  <source src="/ja/vrchat-launchpad-world.mp4"/>
 </video>
 
 ## よくある質問
 
-### Q や E を押してもメニューが表示されない
+### Q や E を押してもメニューが開かない
 
-SteamVR のシステムメニューが開いている可能性があります。システムメニューは VR View にのみ表示されます。下の動画の右側のウィンドウが VR View です。
+多くの場合、SteamVR のシステムメニューが開いたままになっていることが原因です。システムメニューは VR View にのみ表示されます。下の動画の右側のウィンドウが VR View です。
 
-Bridge でコントローラーのシステムボタンをクリックしてシステムメニューを閉じてから、もう一度 Q または E を押すと、クイックメニューまたはアクションメニューが正常に開きます。
+Bridge のメイン画面で右コントローラーの **システムボタン** をクリックしてシステムメニューを閉じると、Q や E でメニューを正常に開けるようになります。
 
-<video controls width="100%">
-  <source src="/ja/vrchat-faq-system-menu.mp4"/>
+<video controls width="100%" style={{aspectRatio: '1520 / 708'}}>
+  <source src="/ja/vrchat-faq-system-menu-close.mp4"/>
 </video>
 
-### クイックメニューが表示された後に消えてしまう
+### Q を押すとクイックメニューが一瞬表示されて消える
 
-多くの場合、以前に開いたメニューが閉じられておらず、Avatar の手に付いたままになっていることが原因です。マウス＆キーボード操作中にマウスを下に動かして視点を下げ、Avatar の手にメニューが表示されていないか確認してください。
+Q を押すと、クイックメニューが表示されてすぐに消えてしまいます。
 
-メニューがある場合は、Bridge でコントローラーのメニューボタンをクリックして閉じてください。複数回クリックが必要な場合があります。閉じた後は、クイックメニューを再び正常に開けるようになります。
+<video controls width="100%" style={{aspectRatio: '1520 / 708'}}>
+  <source src="/ja/vrchat-faq-menu-1-vanish.mp4"/>
+</video>
 
-<video controls width="100%">
-  <source src="/ja/vrchat-faq-menu-in-hand.mp4"/>
+多くの場合、以前に開いたメニューが閉じられておらず、Avatar の手元に表示されたままになっていることが原因です。マウス＆キーボード操作中に視点を下に向けると、Avatar の手元にメニューが表示されているのを確認できます。
+
+<video controls width="100%" style={{aspectRatio: '1520 / 708'}}>
+  <source src="/ja/vrchat-faq-menu-2-in-hand.mp4"/>
+</video>
+
+Esc を押してマウス＆キーボード操作を終了し、Bridge のメイン画面で右コントローラーの **メニューボタン**（B）をクリックしてメニューを閉じます。もう一度マウス＆キーボード操作に入って下を見ると、Avatar の手元からメニューが消えています。
+
+<video controls width="100%" style={{aspectRatio: '1520 / 708'}}>
+  <source src="/ja/vrchat-faq-menu-3-close.mp4"/>
+</video>
+
+その後は、Q を押すとクイックメニューが正常に開きます。
+
+<video controls width="100%" style={{aspectRatio: '1520 / 708'}}>
+  <source src="/ja/vrchat-faq-menu-4-reopen.mp4"/>
 </video>

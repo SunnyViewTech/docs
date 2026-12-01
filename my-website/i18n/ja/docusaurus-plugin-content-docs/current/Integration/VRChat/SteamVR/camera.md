@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
 title: Stream Camera
-slug: /vrchat-steamvr-camera
+slug: /vrchat-virtual-camera
 className: translation-complete
 ---
 
@@ -50,6 +50,18 @@ Flying モードをオンにすると、カメラが Avatar から離れて自�
   <source src="/ja/vrchat-stream-camera-flipped.mp4"/>
 </video>
 :::
+
+## Bridge から Flying モードを切り替える
+
+Bridge の **カメラ飛行** をクリックして、Flying モードを直接オン・オフすることもできます。マウス＆キーボード操作に入ったり、VR View でカメラ設定を操作したりする必要はありません。このボタンは OSC で VRChat を操作するため、先に VRChat で OSC を有効にしてください。手順は [OSC モード](/vrchat-osc#vrchat-側) をご覧ください。
+
+1. Bridge の **カメラ飛行** をクリックします。ボタンがハイライト表示されると、Flying モードがオンになっています。
+2. VRChat ウィンドウに切り替え、マウスとキーボードでカメラの位置と角度を調整します。
+3. 調整が終わったら Bridge に戻り、もう一度 **カメラ飛行** をクリックして Flying モードをオフにします。カメラは現在の位置に固定され、その後 VRChat ウィンドウでマウスを動かしても視点は変わりません。
+
+<video controls width="100%">
+  <source src="/ja/vrchat-stream-camera-flying-bridge.mp4"/>
+</video>
 
 ## Stream Camera を閉じる
 
