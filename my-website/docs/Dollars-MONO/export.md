@@ -39,13 +39,13 @@ Facial expression files will be named with "Dollars_BS_" followed by a timestamp
 
 Depending on the operating system, the files will be saved in the following directory.
 
-- - Windows
+- Windows
 
 ```C:\Users\[Username]\AppData\LocalLow\SunnyView\Dollars_MONO\```
 
-- MacOS
+- macOS
 
-```/Users/[Username]/Library/Application Support/com.SunnyView.Dollars-MONO```
+```/Users/[Username]/Documents/Dollars MONO```
 
 You can change the export folder in the Options dialog.
 

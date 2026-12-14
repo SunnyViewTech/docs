@@ -28,6 +28,15 @@ Dollars_MONO.exe -batchmode -input "D:\videos\a.mp4" "D:\videos\more" -out "D:\o
 ```
 
 </TabItem>
+<TabItem value="mac" label="macOS Terminal">
+
+Run the following command in Terminal. The trailing `&` makes the command return immediately while MONO keeps processing in the background.
+
+```bash
+/Applications/Dollars_MONO.app/Contents/MacOS/Dollars_MONO -batchmode -input ~/Movies/a.mp4 -out ~/Documents/out -report ~/Documents/out/report.json -progress ~/Documents/out/progress.txt &
+```
+
+</TabItem>
 <TabItem value="python" label="Python">
 
 ```python
@@ -66,6 +75,16 @@ Open a Command Prompt (cmd) in the MONO installation folder and run the followin
 ```bat
 start /wait "" Dollars_MONO.exe -batchmode -input "D:\videos\a.mp4" "D:\videos\more" -out "D:\output" -report "D:\output\report.json"
 echo %errorlevel%
+```
+
+</TabItem>
+<TabItem value="mac" label="macOS Terminal">
+
+Run the following two commands in Terminal. Terminal waits until MONO exits, and `echo $?` shows the exit code.
+
+```bash
+/Applications/Dollars_MONO.app/Contents/MacOS/Dollars_MONO -batchmode -input ~/Movies/a.mp4 -out ~/Documents/out
+echo $?
 ```
 
 </TabItem>

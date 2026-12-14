@@ -46,7 +46,7 @@ BVH を Virt-A-Mate で使用する場合は、4 番目の形式を選択して�
 
 - macOS
 
-```/Users/[Username]/Library/Application Support/com.SunnyView.Dollars-MONO```
+```/Users/[Username]/Documents/Dollars MONO```
 
 **保存先** は **設定** で変更できます。
 

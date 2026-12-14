@@ -1,4 +1,5 @@
 ---
+unlisted: true
 sidebar_position: 100
 title: （非推奨）肩幅の測定
 className: translation-complete

@@ -29,6 +29,15 @@ Dollars_MONO.exe -batchmode -input "D:\videos\a.mp4" "D:\videos\more" -out "D:\o
 ```
 
 </TabItem>
+<TabItem value="mac" label="macOS ターミナル">
+
+ターミナルで次のコマンドを実行します。末尾の `&` によりコマンドはすぐに戻り、MONO はバックグラウンドで処理を続けます。
+
+```bash
+/Applications/Dollars_MONO.app/Contents/MacOS/Dollars_MONO -batchmode -input ~/Movies/a.mp4 -out ~/Documents/out -report ~/Documents/out/report.json -progress ~/Documents/out/progress.txt &
+```
+
+</TabItem>
 <TabItem value="python" label="Python">
 
 ```python
@@ -67,6 +76,16 @@ MONO のインストールフォルダーでコマンドプロンプト（cmd）
 ```bat
 start /wait "" Dollars_MONO.exe -batchmode -input "D:\videos\a.mp4" "D:\videos\more" -out "D:\output" -report "D:\output\report.json"
 echo %errorlevel%
+```
+
+</TabItem>
+<TabItem value="mac" label="macOS ターミナル">
+
+ターミナルで次の 2 行を順に実行します。ターミナルは MONO の終了を待ち、`echo $?` は終了コードを表示します。
+
+```bash
+/Applications/Dollars_MONO.app/Contents/MacOS/Dollars_MONO -batchmode -input ~/Movies/a.mp4 -out ~/Documents/out
+echo $?
 ```
 
 </TabItem>
