@@ -16,7 +16,7 @@ VRChat's interactions are designed for VR devices. Without a VR device, the expe
 
 ## Moving and Turning
 
-Use the following keys to move and turn your avatar.
+Click the VRChat window so that it has input focus, then use the following keys to move and turn your avatar.
 
 | Key | Description |
 | --- | --- |
@@ -26,6 +26,10 @@ Use the following keys to move and turn your avatar.
 | D | Move right |
 | Comma (,) | Turn left |
 | Period (.) | Turn right |
+
+<video controls width="100%" style={{aspectRatio: '1664 / 964'}}>
+  <source src="/vrchat-move-turn.mp4"/>
+</video>
 
 ## Menus
 

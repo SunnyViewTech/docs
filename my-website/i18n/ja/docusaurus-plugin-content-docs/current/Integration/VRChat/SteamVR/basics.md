@@ -17,7 +17,7 @@ VRChat の操作は VR デバイス向けに設計されています。VR デバ
 
 ## 移動と方向転換
 
-以下のキーで Avatar の移動と方向転換を行います。
+VRChat ウィンドウをクリックして入力フォーカスを VRChat に移してから、以下のキーで Avatar の移動と方向転換を行います。
 
 | キー | 説明 |
 | --- | --- |
@@ -27,6 +27,10 @@ VRChat の操作は VR デバイス向けに設計されています。VR デバ
 | D | 右へ移動 |
 | カンマ（,） | 左を向く |
 | ピリオド（.） | 右を向く |
+
+<video controls width="100%" style={{aspectRatio: '1664 / 964'}}>
+  <source src="/ja/vrchat-move-turn.mp4"/>
+</video>
 
 ## メニュー
 
